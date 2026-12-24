@@ -165,7 +165,7 @@ A few selected projects:
     monospace font for terminals, editors, and agentic work, blending Airbus B612 Mono
     letterforms with Hack symbols
 
-- Knowledge, documents, and visualization
+- Knowledge and documents
 
   - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): High-quality
     diarized transcription, summaries, and annotated HTML and PDF for videos and
