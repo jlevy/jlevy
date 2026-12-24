@@ -28,10 +28,14 @@ engineering*, *design*, and *knowledge tools*:
     [**tbd**](https://github.com/jlevy/tbd) and
     [**metaproc**](https://github.com/jlevy/metaproc)
 
-  - Structured documents, research, and publishing workflows, including
-    [**KPress**](https://github.com/jlevy/kpress),
-    [**Practical Prose**](https://github.com/jlevy/practical-prose), and
-    [**The Squares Project**](https://github.com/jlevy/squares)
+  - Structured documents, writing, and publishing workflows, including
+    [**KPress**](https://github.com/jlevy/kpress) and
+    [**Practical Prose**](https://github.com/jlevy/practical-prose)
+
+  - [**The Squares Project**](https://github.com/jlevy/squares)
+    ([squaremath.org](https://squaremath.org/)): Began a large open-source effort on the
+    square packing problem and now archives, tabulates, and validates hundreds of new
+    mathematical results, bounds, and proofs (with agent-based third-party verification)
 
   - Accurate reasoning and prediction with agents, including for financial analyses
 
@@ -200,9 +204,10 @@ A few selected projects:
 
 - Research and experimental
 
-  - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Comprehensive
-    open archive, atlas ([squaremath.org](https://squaremath.org/)), and agent-validated
-    survey of results on the square packing problem
+  - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Full archive
+    and atlas ([squaremath.org](https://squaremath.org/)) of known results on the square
+    packing problem (n = 1–324), with agent-based third-party validation, papers, and
+    tools
 
   - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
     library with media and content processing capabilities (experimental, though I use
