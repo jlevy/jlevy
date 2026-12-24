@@ -114,13 +114,6 @@ A few selected projects:
   - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
     multi-step coding-agent workflows
 
-  - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
-    extensive agent playbook and guidelines for automated porting of Python to Rust
-
-  - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
-    Hardening playbooks and audit scripts for npm, PyPI, crates.io, Go, CI, and AI agent
-    workspaces
-
 - Interfaces and design
 
   - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
@@ -149,6 +142,13 @@ A few selected projects:
 
   - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
     SearXNG web search engine you can run with one command
+
+  - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
+    extensive agent playbook and guidelines for automated porting of Python to Rust
+
+  - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
+    Hardening playbooks and audit scripts for npm, PyPI, crates.io, Go, CI, and AI agent
+    workspaces
 
   - [**simple-modern-uv**](https://github.com/jlevy/simple-modern-uv): A minimal agent
     skill and template for modern Python projects with uv, ruff, BasedPyright, pytest,
