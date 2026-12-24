@@ -114,9 +114,6 @@ A few selected projects:
   - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
     multi-step coding-agent workflows
 
-  - [**tryscript**](https://github.com/jlevy/tryscript): Golden testing in Markdown for
-    CLI apps (useful for helping agents write CLIs for agents!)
-
   - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
     extensive agent playbook and guidelines for automated porting of Python to Rust
 
@@ -143,6 +140,9 @@ A few selected projects:
 
   - [**vidtk**](https://github.com/jlevy/vidtk): CLI and agent skill for script-driven
     demo videos of terminal, web, and macOS apps
+
+  - [**tryscript**](https://github.com/jlevy/tryscript): Golden testing in Markdown for
+    CLI apps (useful for helping agents write CLIs for agents!)
 
   - [**repren**](https://github.com/jlevy/repren): Zero-dependency bulk replace/rename
     CLI and agent skill
