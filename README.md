@@ -18,8 +18,16 @@ Please reach out if you think you should!
 Generally, my interests lie at the intersection of *AI*, *writing*, *software
 engineering*, *design*, and *knowledge tools*:
 
-- **Lately:** I’m focusing on workflows and tools for agent work and agent coding:
+- **Lately:** I’m having fun with agents in various ways:
 
+  - Math: In August 2026, I used AI to prove new best lower bounds on a centuries-old
+    geometry, packing of 11 squares. My results were built on in an open source effort
+    of dozens of others, and now there are over 400 new mathematical results on square packing.
+    [**The Squares Project**](https://github.com/jlevy/squares)
+    ([squaremath.org](https://squaremath.org/)) visualizes, tabulates and
+    validates hundreds of new mathematical results, bounds, and proofs using agent-based
+    third-party verification.
+    
   - Fast local tools built for humans and agents working together:
     [**Metabrowser**](https://github.com/jlevy/metabrowser) and
     [**fdu**](https://github.com/jlevy/fdu)
@@ -29,17 +37,9 @@ engineering*, *design*, and *knowledge tools*:
     [**metaproc**](https://github.com/jlevy/metaproc)
 
   - Structured documents, writing, and publishing workflows, including
-    [**KPress**](https://github.com/jlevy/kpress) and
     [**Practical Prose**](https://github.com/jlevy/practical-prose)
 
   - Accurate reasoning and prediction with agents, including for financial analyses
-
-- **The Squares Project:** In August 2026, I proved new best lower bounds on packing 11
-  unit squares, which began a larger open-source effort on the square packing problem.
-  I converted that work into [**The Squares Project**](https://github.com/jlevy/squares)
-  ([squaremath.org](https://squaremath.org/)), which now archives, tabulates, and
-  validates hundreds of new mathematical results, bounds, and proofs using agent-based
-  third-party verification.
 
 - **Inspiration:** I believe the purpose of technology is to improve our collective
   knowledge and intelligence and to solve human problems.
@@ -114,6 +114,12 @@ A few selected projects:
   - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
     multi-step coding-agent workflows
 
+- **Math**
+
+  - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Full archive
+    and atlas ([squaremath.org](https://squaremath.org/)) of square packing results for
+    n = 1–1024, with papers, tools, and agent-based verification
+  
 - **Interfaces and design**
 
   - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
@@ -122,6 +128,10 @@ A few selected projects:
   - [**KPress**](https://github.com/jlevy/kpress): Typesetting Markdown into HTML
     documents and static sites (powers Metabrowser)
 
+  - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
+    library with media and content processing capabilities (experimental, though I use
+    it a lot and it has some cool ideas!)
+ 
   - [**Planetaire Mono**](https://github.com/jlevy/planetaire): Legible monospace font
     for terminals, editors, and agentic work, blending Airbus B612 Mono letterforms with
     Hack symbols
@@ -201,16 +211,6 @@ A few selected projects:
 
   - [**on-books**](https://github.com/jlevy/on-books): Readings and notes on the past,
     present, and future of books
-
-- **Research and experimental**
-
-  - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Full archive
-    and atlas ([squaremath.org](https://squaremath.org/)) of square packing results for
-    n = 1–324, with papers, tools, and agent-based verification
-
-  - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
-    library with media and content processing capabilities (experimental, though I use
-    it a lot and it has some cool ideas!)
 
 A few writings (these are rough and I’d appreciate feedback):
 
