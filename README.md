@@ -105,7 +105,7 @@ some other arcana.
 
 A few selected projects:
 
-- Agent orchestration
+- **Agent orchestration**
 
   - [**tbd**](https://github.com/jlevy/tbd): Git-native beads, spec-driven workflows,
     knowledge injection, and shortcuts for coding agents *(what I use every day now for
@@ -114,7 +114,7 @@ A few selected projects:
   - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
     multi-step coding-agent workflows
 
-- Interfaces and design
+- **Interfaces and design**
 
   - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
     for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
@@ -126,7 +126,7 @@ A few selected projects:
     for terminals, editors, and agentic work, blending Airbus B612 Mono letterforms with
     Hack symbols
 
-- Modern CLIs and tools for agents
+- **Modern CLIs and tools for agents**
 
   - *✨NEW✨* [**fdu**](https://github.com/jlevy/fdu): Fast Rust `du` replacement and
     file-tree analyzer for 100+ GB, million-file worktrees
@@ -167,7 +167,7 @@ A few selected projects:
   - [**py-app-standalone**](https://github.com/jlevy/py-app-standalone): Standalone,
     relocatable Python app builds using uv
 
-- Knowledge and documents
+- **Knowledge and documents**
 
   - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): Diarized
     transcription, summaries, and annotated HTML and PDF for videos and podcasts
@@ -191,7 +191,7 @@ A few selected projects:
     [**sidematter-format**](https://github.com/jlevy/sidematter-format): Simple
     conventions and formats for metadata and assets on any file or alongside any file
 
-- Writing and books
+- **Writing and books**
 
   - [**Practical Prose**](https://github.com/jlevy/practical-prose): Extensive
     guidelines, rubric, CLI, and agent skills for high-quality practical writing
@@ -202,7 +202,7 @@ A few selected projects:
   - [**on-books**](https://github.com/jlevy/on-books): Readings and notes on the past,
     present, and future of books
 
-- Research and experimental
+- **Research and experimental**
 
   - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Full archive
     and atlas ([squaremath.org](https://squaremath.org/)) of square packing results for
