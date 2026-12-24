@@ -153,13 +153,19 @@ A few selected projects:
   - [**py-app-standalone**](https://github.com/jlevy/py-app-standalone): Standalone,
     relocatable Python app builds using uv
 
-- Knowledge, documents, and visualization
+- Design and UX
 
   - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
     for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
 
   - [**KPress**](https://github.com/jlevy/kpress): Typesetting complex Markdown into
     polished HTML documents and static sites (powers Metabrowser)
+
+  - [**Planetaire Mono**](https://github.com/jlevy/planetaire): A highly legible
+    monospace font for terminals, editors, and agentic work, blending Airbus B612 Mono
+    letterforms with Hack symbols
+
+- Knowledge, documents, and visualization
 
   - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): High-quality
     diarized transcription, summaries, and annotated HTML and PDF for videos and
@@ -195,12 +201,6 @@ A few selected projects:
 
   - [**on-books**](https://github.com/jlevy/on-books): Readings and notes on the past,
     present, and future of books
-
-- Design
-
-  - [**Planetaire Mono**](https://github.com/jlevy/planetaire): A highly legible
-    monospace font for terminals, editors, and agentic work, blending Airbus B612 Mono
-    letterforms with Hack symbols
 
 - Research and experimental
 
