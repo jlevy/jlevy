@@ -2,15 +2,9 @@
 
 Hi! In case you want to get to know me or my work, this is a cheat sheet.
 
-### Finding Me
-
-- [**@ojoshe**](https://twitter.com/ojoshe) on Twitter/X (this is best for DMs)
-
-- [**github.com/jlevy**](https://github.com/jlevy) (for open source)
-
-- [**linkedin.com/in/jlevy**](https://www.linkedin.com/in/jlevy/) (slow on messages
-  here)
-
+Find me at [**x.com/ojoshe**](https://x.com/ojoshe) (this is best for DMs)
+or [**github.com/jlevy**](https://github.com/jlevy)
+or [**linkedin.com/in/jlevy**](https://www.linkedin.com/in/jlevy/) (but I can be slow on email and LinkedIn).
 Please reach out if you think you should!
 
 ### Selected Work
@@ -21,10 +15,9 @@ engineering*, *design*, and *knowledge tools*:
 - **Lately:** I’m having fun with agents in various ways:
 
   - Math: In August 2026, I used AI to prove new best lower bounds on a centuries-old
-    geometry, packing of 11 squares. My results were built on in an open source effort
-    of dozens of others, and now there are over 400 new mathematical results on square packing.
-    [**The Squares Project**](https://github.com/jlevy/squares)
-    ([squaremath.org](https://squaremath.org/)) visualizes, tabulates and
+    geometry, packing of 11 squares. Dozens of others on Twitter began building on
+    these results. This has evolved into  [**The Squares Project**](https://github.com/jlevy/squares)
+    ([squaremath.org](https://squaremath.org/)), which visualizes, tabulates and
     validates hundreds of new mathematical results, bounds, and proofs using agent-based
     third-party verification.
     
