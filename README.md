@@ -32,12 +32,14 @@ engineering*, *design*, and *knowledge tools*:
     [**KPress**](https://github.com/jlevy/kpress) and
     [**Practical Prose**](https://github.com/jlevy/practical-prose)
 
-  - [**The Squares Project**](https://github.com/jlevy/squares)
-    ([squaremath.org](https://squaremath.org/)): Began a large open-source effort on the
-    square packing problem and now archives, tabulates, and validates hundreds of new
-    mathematical results, bounds, and proofs (with agent-based third-party verification)
-
   - Accurate reasoning and prediction with agents, including for financial analyses
+
+- **The Squares Project:** In August 2026, I proved new best lower bounds on packing 11
+  unit squares, which began a larger open-source effort on the square packing problem.
+  I converted that work into [**The Squares Project**](https://github.com/jlevy/squares)
+  ([squaremath.org](https://squaremath.org/)), which now archives, tabulates, and
+  validates hundreds of new mathematical results, bounds, and proofs using agent-based
+  third-party verification.
 
 - **Inspiration:** I believe the purpose of technology is to improve our collective
   knowledge and intelligence and to solve human problems.
@@ -75,9 +77,9 @@ engineering*, *design*, and *knowledge tools*:
 
 - **Engineering:** I’ve loved programming since I was a kid.
   I have been a founding engineer and engineering leader at several startups in AI,
-  SaaS, and web search, some failed, some successful (backend/distributed systems,
-  full-stack web/JS/Node/TypeScript/React, Python, Java, C/C++, and older esoteric
-  things like Lisp and Prolog).
+  SaaS, and web search, some failed, some successful (backend/distributed systems, full
+  stack web/JS/Node/TypeScript/React, Python, Java, C/C++, and older esoteric things
+  like Lisp and Prolog).
   Also devops—AWS has given me the honor of being an “AWS Hero.”
 
 ### Personal
@@ -95,7 +97,7 @@ For me, this includes exceptional books of all kinds, moral philosophy, media th
 human relationships, psychology, mental health, psychedelic medicine, fitness and
 nutrition, politics and media, startups and entrepreneurship, AI (history and future),
 product design, typography, software engineering, logic and foundations of mathematics,
-running or hiking the mountains and deserts of California, fingerstyle guitar, 15th–18th
+running or hiking the mountains and deserts of California, fingerstyle guitar, 15th-18th
 century lute music, early American blues, Brazilian Portuguese, truth, kindness, and
 some other arcana.
 
@@ -109,8 +111,8 @@ A few selected projects:
     knowledge injection, and shortcuts for coding agents *(what I use every day now for
     agent coding)*
 
-  - [**metaproc**](https://github.com/jlevy/metaproc): Resumable DAG process framework
-    for complex, multi-step coding-agent workflows
+  - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
+    multi-step coding-agent workflows
 
   - [**tryscript**](https://github.com/jlevy/tryscript): Golden testing in Markdown for
     CLI apps (useful for helping agents write CLIs for agents!)
@@ -119,19 +121,31 @@ A few selected projects:
     extensive agent playbook and guidelines for automated porting of Python to Rust
 
   - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
-    Copy-pasteable hardening playbooks and audit scripts for npm, PyPI, crates.io, Go,
-    CI, and AI agent workspaces
+    Hardening playbooks and audit scripts for npm, PyPI, crates.io, Go, CI, and AI agent
+    workspaces
+
+- Interfaces and design
+
+  - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
+    for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
+
+  - [**KPress**](https://github.com/jlevy/kpress): Typesetting Markdown into HTML
+    documents and static sites (powers Metabrowser)
+
+  - [**Planetaire Mono**](https://github.com/jlevy/planetaire): Legible monospace font
+    for terminals, editors, and agentic work, blending Airbus B612 Mono letterforms with
+    Hack symbols
 
 - Modern CLIs and tools for agents
 
   - *✨NEW✨* [**fdu**](https://github.com/jlevy/fdu): Fast Rust `du` replacement and
-    file-tree analyzer for 100GB+, million-file worktrees
+    file-tree analyzer for 100+ GB, million-file worktrees
 
   - [**vidtk**](https://github.com/jlevy/vidtk): CLI and agent skill for script-driven
     demo videos of terminal, web, and macOS apps
 
-  - [**repren**](https://github.com/jlevy/repren): Zero-dependency, agent-friendly bulk
-    replace/rename CLI and agent skill
+  - [**repren**](https://github.com/jlevy/repren): Zero-dependency bulk replace/rename
+    CLI and agent skill
 
   - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
     SearXNG web search engine you can run with one command
@@ -153,23 +167,10 @@ A few selected projects:
   - [**py-app-standalone**](https://github.com/jlevy/py-app-standalone): Standalone,
     relocatable Python app builds using uv
 
-- Design and UX
-
-  - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
-    for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
-
-  - [**KPress**](https://github.com/jlevy/kpress): Typesetting complex Markdown into
-    polished HTML documents and static sites (powers Metabrowser)
-
-  - [**Planetaire Mono**](https://github.com/jlevy/planetaire): A highly legible
-    monospace font for terminals, editors, and agentic work, blending Airbus B612 Mono
-    letterforms with Hack symbols
-
 - Knowledge and documents
 
-  - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): High-quality
-    diarized transcription, summaries, and annotated HTML and PDF for videos and
-    podcasts
+  - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): Diarized
+    transcription, summaries, and annotated HTML and PDF for videos and podcasts
 
   - [**flowmark**](https://github.com/jlevy/flowmark) (Python) and
     [**flowmark-rs**](https://github.com/jlevy/flowmark-rs) (fast auto-synced Rust port,
@@ -177,9 +178,8 @@ A few selected projects:
     semantic line wrapping
 
   - [**flexdoc**](https://github.com/jlevy/flexdoc) and
-    [**chopdiff**](https://github.com/jlevy/chopdiff): Source-grounded Markdown and text
-    document model plus diff filtering, text mapping, and windowed transforms for LLM
-    applications
+    [**chopdiff**](https://github.com/jlevy/chopdiff): Markdown and text document model
+    with diff filtering, text mapping, and windowed transforms for LLM applications
 
   - [**softschema**](https://github.com/jlevy/softschema): Gradual schemas for blending
     structured data with YAML and Markdown documents
@@ -205,9 +205,8 @@ A few selected projects:
 - Research and experimental
 
   - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Full archive
-    and atlas ([squaremath.org](https://squaremath.org/)) of known results on the square
-    packing problem (n = 1–324), with agent-based third-party validation, papers, and
-    tools
+    and atlas ([squaremath.org](https://squaremath.org/)) of square packing results for
+    n = 1–324, with papers, tools, and agent-based verification
 
   - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
     library with media and content processing capabilities (experimental, though I use
