@@ -101,11 +101,10 @@ A few selected projects:
 - **Agent orchestration**
 
   - [**tbd**](https://github.com/jlevy/tbd): Git-native beads, spec-driven workflows,
-    knowledge injection, and shortcuts for coding agents *(what I use every day now for
-    agent coding)*
+    knowledge injection, and shortcuts for coding agents *(recommended: this is the tool of my own I still use most with agents)*
 
   - [**metaproc**](https://github.com/jlevy/metaproc): Resumable process framework for
-    multi-step coding-agent workflows
+    multi-step coding-agent workflows *(I use this very heavily for complex workflows)*
 
 - **Math**
 
@@ -119,80 +118,83 @@ A few selected projects:
     for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
 
   - [**KPress**](https://github.com/jlevy/kpress): Typesetting Markdown into HTML
-    documents and static sites (powers Metabrowser)
+    documents and static sites (powers Metabrowser) *(now some of the most powerful web formatting of complex math and Markdown I'm aware of)*
 
   - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
-    library with media and content processing capabilities (experimental, though I use
-    it a lot and it has some cool ideas!)
+    library with media and content processing capabilities *(experimental, though I use
+    it a lot and it has some cool ideas!)*
  
   - [**Planetaire Mono**](https://github.com/jlevy/planetaire): Legible monospace font
     for terminals, editors, and agentic work, blending Airbus B612 Mono letterforms with
-    Hack symbols
+    Hack symbols *(the font I use every day in the terminal)*
 
-- **Modern CLIs and tools for agents**
+- **Modern CLIs and tools for agents** (all used by me)
 
-  - *✨NEW✨* [**fdu**](https://github.com/jlevy/fdu): Fast Rust `du` replacement and
-    file-tree analyzer for 100+ GB, million-file worktrees
+  - *✨NEW✨* [**fdu**](https://github.com/jlevy/fdu): Fastest `du` replacement and
+    file-tree analyzer for 100+ GB, million-file worktrees *(stable, highly recommended)*
 
   - [**vidtk**](https://github.com/jlevy/vidtk): CLI and agent skill for script-driven
-    demo videos of terminal, web, and macOS apps
+    demo videos of terminal, web, and macOS apps *(new but useful)*
 
   - [**tryscript**](https://github.com/jlevy/tryscript): Golden testing in Markdown for
-    CLI apps (useful for helping agents write CLIs for agents!)
+    CLI apps *(underrated, very useful for helping agents write CLIs for agents!)*
 
   - [**repren**](https://github.com/jlevy/repren): Zero-dependency bulk replace/rename
-    CLI and agent skill
-
-  - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
-    SearXNG web search engine you can run with one command
-
-  - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
-    extensive agent playbook and guidelines for automated porting of Python to Rust
-
-  - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
-    Hardening playbooks and audit scripts for npm, PyPI, crates.io, Go, CI, and AI agent
-    workspaces
+    CLI and agent skill *(speeds up your agents a lot)*
 
   - [**simple-modern-uv**](https://github.com/jlevy/simple-modern-uv): A minimal agent
     skill and template for modern Python projects with uv, ruff, BasedPyright, pytest,
-    GitHub Actions, and PyPI publishing (see also
-    [**uvtemplate**](https://github.com/jlevy/uvtemplate))
+    GitHub Actions, and PyPI publishing *(a good place to point your agent if you're starting a new Python project)*
 
   - [**strif**](https://github.com/jlevy/strif): Tiny, zero-dependency Python library of
-    string, file, and concurrency utilities
+    string, file, and concurrency utilities *(mature, heavily used)*
 
   - [**funlog**](https://github.com/jlevy/funlog): Minimalist decorators for logging,
-    timing, and tallying function calls
+    timing, and tallying function calls *(tiny but useful)*
 
   - [**prettyfmt**](https://github.com/jlevy/prettyfmt): A tiny library for more
-    beautiful Python outputs
+    beautiful Python outputs *(tiny but useful)*
 
   - [**py-app-standalone**](https://github.com/jlevy/py-app-standalone): Standalone,
-    relocatable Python app builds using uv
+    relocatable Python app builds using uv *(proof of concept)*
+ 
+  - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
+    SearXNG web search engine you can run with one command *(proof of concept)*
+
+  - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
+    extensive agent playbook and guidelines for automated porting of Python to Rust *(proof of concept)*
+
+  - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
+    Hardening playbooks and audit scripts for npm, PyPI, crates.io, Go, CI, and AI agent
+    workspaces *(useful, recommended if you don't do this already)*
 
 - **Knowledge and documents**
 
-  - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): Diarized
-    transcription, summaries, and annotated HTML and PDF for videos and podcasts
-
+  - [**softschema**](https://github.com/jlevy/softschema): Gradual schemas for blending
+    structured data with YAML and Markdown documents *(highly recommended as an agent tool,
+    makes agents much smarter about managing data)
+    
   - [**flowmark**](https://github.com/jlevy/flowmark) (Python) and
     [**flowmark-rs**](https://github.com/jlevy/flowmark-rs) (fast auto-synced Rust port,
     recommended for CLI and IDE): Auto-formatter for Markdown with smart typography and
-    semantic line wrapping
+    semantic line wrapping *(stable, useful recommended)*
 
+  - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): Diarized
+    transcription, summaries, and annotated HTML and PDF for videos and podcasts
+    *(less mature but very good quality transcriptions and PDFs)*
+ 
   - [**flexdoc**](https://github.com/jlevy/flexdoc) and
     [**chopdiff**](https://github.com/jlevy/chopdiff): Markdown and text document model
     with diff filtering, text mapping, and windowed transforms for LLM applications
-
-  - [**softschema**](https://github.com/jlevy/softschema): Gradual schemas for blending
-    structured data with YAML and Markdown documents
+    *(great for certain uses)*
 
   - [**Markform**](https://github.com/jlevy/markform): Structured Markdown forms for
-    agents and humans
+    agents and humans *(not as heavily used but has some interesting ideas and formats)*
 
   - [**frontmatter-format**](https://github.com/jlevy/frontmatter-format) and
     [**sidematter-format**](https://github.com/jlevy/sidematter-format): Simple
     conventions and formats for metadata and assets on any file or alongside any file
+    *(tiny but useful)
 
 - **Writing and books**
 
