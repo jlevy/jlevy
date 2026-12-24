@@ -18,15 +18,22 @@ Please reach out if you think you should!
 Generally, my interests lie at the intersection of *AI*, *writing*, *software
 engineering*, *design*, and *knowledge tools*:
 
-- **✨NEW✨** Lately, I’m focusing on workflows for agent work and agent coding:
+- **Lately:** I’m focusing on workflows and tools for agent work and agent coding:
+
+  - Fast local tools built for humans and agents working together:
+    [**Metabrowser**](https://github.com/jlevy/metabrowser) and
+    [**fdu**](https://github.com/jlevy/fdu)
+
+  - Spec-driven agent workflows, task tracking, and orchestration:
+    [**tbd**](https://github.com/jlevy/tbd) and
+    [**metaproc**](https://github.com/jlevy/metaproc)
+
+  - Structured documents, research, and publishing workflows, including
+    [**KPress**](https://github.com/jlevy/kpress),
+    [**Practical Prose**](https://github.com/jlevy/practical-prose), and
+    [**The Squares Project**](https://github.com/jlevy/squares)
 
   - Accurate reasoning and prediction with agents, including for financial analyses
-
-  - A new beads replacement with spec-driven tools:
-    [**tbd**](https://github.com/jlevy/tbd)
-
-  - A new approach to research workflows:
-    [**Markform**](https://github.com/jlevy/markform)
 
 - **Inspiration:** I believe the purpose of technology is to improve our collective
   knowledge and intelligence and to solve human problems.
@@ -45,11 +52,12 @@ engineering*, *design*, and *knowledge tools*:
   written a few popular guides (2M+ readers), including
   [*The Holloway Guide to Equity Compensation*](https://www.holloway.com/g/equity-compensation)
   (the most widely read guide to equity compensation in startups),
-  [*The Art of Command Line*](https://github.com/jlevy/the-art-of-command-line) (150K+
+  [*The Art of Command Line*](https://github.com/jlevy/the-art-of-command-line) (160K+
   stars on GitHub), and [a guide to AWS](https://github.com/open-guides/og-aws).
-  And I’ve written a number of open source libraries in Python.
+  And I’ve written a number of open-source libraries and CLI tools in Python,
+  TypeScript, and Rust.
   Popularity isn’t the best measure of value, but I’m
-  [in the top 20](https://gitstar-ranking.com/users) most-starred accounts on GitHub.
+  [in the top 30](https://gitstar-ranking.com/users) most-starred accounts on GitHub.
 
 - **Publishing:** I started and built most of
   [Holloway](https://www.holloway.com/catalog), a small startup that has rebuilt the
@@ -63,9 +71,9 @@ engineering*, *design*, and *knowledge tools*:
 
 - **Engineering:** I’ve loved programming since I was a kid.
   I have been a founding engineer and engineering leader at several startups in AI,
-  SaaS, and web search, some failed, some successful (backend/distributed systems, full
-  stack web/JS/Node/TypeScript/React, Python, Java, C/C++, and older esoteric things
-  like Lisp and Prolog).
+  SaaS, and web search, some failed, some successful (backend/distributed systems,
+  full-stack web/JS/Node/TypeScript/React, Python, Java, C/C++, and older esoteric
+  things like Lisp and Prolog).
   Also devops—AWS has given me the honor of being an “AWS Hero.”
 
 ### Personal
@@ -83,7 +91,7 @@ For me, this includes exceptional books of all kinds, moral philosophy, media th
 human relationships, psychology, mental health, psychedelic medicine, fitness and
 nutrition, politics and media, startups and entrepreneurship, AI (history and future),
 product design, typography, software engineering, logic and foundations of mathematics,
-running or hiking the mountains and deserts of California, fingerstyle guitar, 15th-18th
+running or hiking the mountains and deserts of California, fingerstyle guitar, 15th–18th
 century lute music, early American blues, Brazilian Portuguese, truth, kindness, and
 some other arcana.
 
@@ -91,53 +99,46 @@ some other arcana.
 
 A few selected projects:
 
-- Agent coding
+- Agent orchestration
 
-  - *✨NEW✨* [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook):
-    An extensive agent playbook for automated porting of Python to Rust
+  - [**tbd**](https://github.com/jlevy/tbd): Git-native beads, spec-driven workflows,
+    knowledge injection, and shortcuts for coding agents *(what I use every day now for
+    agent coding)*
 
-  - *✨NEW✨* [**tbd**](https://github.com/jlevy/tbd): Agent coding power tool with better
-    beads, knowledge injection *👈 check it out, what I use every day now for agent
-    coding*
+  - [**metaproc**](https://github.com/jlevy/metaproc): Resumable DAG process framework
+    for complex, multi-step coding-agent workflows
 
-  - *✨NEW✨* [**tryscript**](https://github.com/jlevy/tryscript): Golden testing for CLI
-    apps (very useful for helping agents write CLIs for agents!)
+  - [**tryscript**](https://github.com/jlevy/tryscript): Golden testing in Markdown for
+    CLI apps (useful for helping agents write CLIs for agents!)
 
-  - *✨NEW✨* [**Markform**](https://github.com/jlevy/markform): Structured Markdown
-    documents for agents and humans
+  - [**rust-porting-playbook**](https://github.com/jlevy/rust-porting-playbook): An
+    extensive agent playbook and guidelines for automated porting of Python to Rust
 
-- On writing
+  - [**supply-chain-hardening**](https://github.com/jlevy/supply-chain-hardening):
+    Copy-pasteable hardening playbooks and audit scripts for npm, PyPI, crates.io, Go,
+    CI, and AI agent workspaces
 
-  - *✨NEW✨* [**Practical Prose**](https://github.com/jlevy/practical-prose): Extensive
-    guidelines and tools for high-quality practical writing with agents
+- Modern CLIs and tools for agents
 
-  - [**on-books**](https://github.com/jlevy/on-books): Readings and notes on the past,
-    present, and future of books
+  - *✨NEW✨* [**fdu**](https://github.com/jlevy/fdu): Fast Rust `du` replacement and
+    file-tree analyzer for 100GB+, million-file worktrees
 
-- Document, text, and LLM libraries *✨NEW✨*
+  - [**vidtk**](https://github.com/jlevy/vidtk): CLI and agent skill for script-driven
+    demo videos of terminal, web, and macOS apps
 
-  - [**repren**](https://github.com/jlevy/repren): Agent-friendly bulk replace/rename
-    tool
+  - [**repren**](https://github.com/jlevy/repren): Zero-dependency, agent-friendly bulk
+    replace/rename CLI and agent skill
 
-  - [**flowmark**](https://github.com/jlevy/flowmark) (Python) and
-    [**flowmark-rs**](https://github.com/jlevy/flowmark-rs) (auto-port to Rust): The
-    most advanced (and now fastest) auto-formatter for Markdown
+  - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
+    SearXNG web search engine you can run with one command
 
-  - [**chopdiff**](https://github.com/jlevy/chopdiff): Parsing, diffing, diff filtering,
-    chunking, and windowed transforms of text to support LLM applications
+  - [**simple-modern-uv**](https://github.com/jlevy/simple-modern-uv): A minimal agent
+    skill and template for modern Python projects with uv, ruff, BasedPyright, pytest,
+    GitHub Actions, and PyPI publishing (see also
+    [**uvtemplate**](https://github.com/jlevy/uvtemplate))
 
-  - [**frontmatter-format**](https://github.com/jlevy/frontmatter-format) and
-    [**sidematter-format**](https://github.com/jlevy/sidematter-format): Simple
-    conventions and formats for metadata and assets on any file or alongside any file
-
-- Modern Python infra
-
-  - [**simple-modern-uv**](https://github.com/jlevy/simple-modern-uv): A minimal, modern
-    Python project template, good if you’re starting a new project, with
-    uv/ruff/Pyright/GitHub actions/PyPI publishing (used by uvtemplate)
-
-  - [**strif**](https://github.com/jlevy/strif): Tiny, useful Python lib for strings and
-    files
+  - [**strif**](https://github.com/jlevy/strif): Tiny, zero-dependency Python library of
+    string, file, and concurrency utilities
 
   - [**funlog**](https://github.com/jlevy/funlog): Minimalist decorators for logging,
     timing, and tallying function calls
@@ -148,27 +149,66 @@ A few selected projects:
   - [**py-app-standalone**](https://github.com/jlevy/py-app-standalone): Standalone,
     relocatable Python app builds using uv
 
-- Knowledge and content experimentation
+- Knowledge, documents, and visualization
 
-  - [**Kash**](https://github.com/jlevy/kash): A powerful, Python-based AI-native shell
-    with media and content processing capabilities (experimental but I use it a lot and
-    it has some cool ideas!)
+  - *✨NEW✨* [**Metabrowser**](https://github.com/jlevy/metabrowser): Fast local browser
+    for files, Markdown, data, Git diffs, and PR stacks, built for humans and agents
 
-  - [**Textpress**](https://github.com/jlevy/textpress): Simple publishing for complex
-    ideas
+  - [**KPress**](https://github.com/jlevy/kpress): Typesetting complex Markdown into
+    polished HTML documents and static sites (powers Metabrowser)
+
+  - [**deep-transcribe**](https://github.com/jlevy/deep-transcribe): High-quality
+    diarized transcription, summaries, and annotated HTML and PDF for videos and
+    podcasts
+
+  - [**flowmark**](https://github.com/jlevy/flowmark) (Python) and
+    [**flowmark-rs**](https://github.com/jlevy/flowmark-rs) (fast auto-synced Rust port,
+    recommended for CLI and IDE): Auto-formatter for Markdown with smart typography and
+    semantic line wrapping
+
+  - [**flexdoc**](https://github.com/jlevy/flexdoc) and
+    [**chopdiff**](https://github.com/jlevy/chopdiff): Source-grounded Markdown and text
+    document model plus diff filtering, text mapping, and windowed transforms for LLM
+    applications
+
+  - [**softschema**](https://github.com/jlevy/softschema): Gradual schemas for blending
+    structured data with YAML and Markdown documents
+
+  - [**Markform**](https://github.com/jlevy/markform): Structured Markdown forms for
+    agents and humans
+
+  - [**frontmatter-format**](https://github.com/jlevy/frontmatter-format) and
+    [**sidematter-format**](https://github.com/jlevy/sidematter-format): Simple
+    conventions and formats for metadata and assets on any file or alongside any file
+
+- Writing and books
+
+  - [**Practical Prose**](https://github.com/jlevy/practical-prose): Extensive
+    guidelines, rubric, CLI, and agent skills for high-quality practical writing
 
   - [**Leximetry**](https://github.com/jlevy/leximetry): A tool to measure the
     characteristics of text
 
-- Handy hacks wrapping useful projects
+  - [**on-books**](https://github.com/jlevy/on-books): Readings and notes on the past,
+    present, and future of books
 
-  - [**tminify**](https://github.com/jlevy/tminify): Modern JS/CSS/HTML minification
-    with terser plus Tailwind v4 compilation as a CLI and Python library
+- Design
 
-  - [**simplexng**](https://github.com/jlevy/simplexng): A repackage of the local
-    SearXNG web search engine you can run with one command
+  - [**Planetaire Mono**](https://github.com/jlevy/planetaire): A highly legible
+    monospace font for terminals, editors, and agentic work, blending Airbus B612 Mono
+    letterforms with Hack symbols
 
-A few new writings (these are rough and I’d appreciate feedback) *✨NEW✨*
+- Research and experimental
+
+  - *✨NEW✨* [**The Squares Project**](https://github.com/jlevy/squares): Comprehensive
+    open archive, atlas ([squaremath.org](https://squaremath.org/)), and agent-validated
+    survey of results on the square packing problem
+
+  - [**Kash**](https://github.com/jlevy/kash): A Python-based AI-native shell and action
+    library with media and content processing capabilities (experimental, though I use
+    it a lot and it has some cool ideas!)
+
+A few writings (these are rough and I’d appreciate feedback):
 
 - [*The Philosophy of Command Line*](https://github.com/jlevy/the-philosophy-of-command-line):
   Some philosophical reflections on software
@@ -179,13 +219,17 @@ A few new writings (these are rough and I’d appreciate feedback) *✨NEW✨*
 Some older writings and guides:
 
 - [**the-art-of-command-line**](https://github.com/jlevy/the-art-of-command-line):
-  Master the command line, in one page (150K+ stars, available in ~20 languages and one
-  of the top 40 most-starred GitHub repos of all time, but in need of an update, which I
-  hope to do soon!)
+  Master the command line, in one page (160K+ stars, available in ~20 languages and one
+  of the top 100 most-starred GitHub repos of all time, but in need of an update, which
+  I hope to do soon!)
 
 - [**og-aws**](https://github.com/open-guides/og-aws): A practical guide to Amazon Web
   Services (35K+ stars, for a while one of the most popular docs ever for AWS)
 
 - [**og-equity-compensation**](https://github.com/jlevy/og-equity-compensation):
-  Original open source version of a guide to equity compensation for startup employees
-  and founders (9K+ stars)
+  Original open-source version of a guide to equity compensation for startup employees
+  and founders (11K+ stars)
+
+<!-- This document follows common-doc-guidelines.md.
+See github.com/jlevy/practical-prose and review guidelines before editing.
+-->
